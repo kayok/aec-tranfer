@@ -7,7 +7,7 @@ on:
 
 jobs:
   test:
-    runs-on: md-gdcc-137
+    runs-on: md-gdcc-137-new
     steps:
       - run: echo "Runner is working 🎉"
       - run: uname -a
