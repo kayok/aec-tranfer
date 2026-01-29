@@ -1,0 +1,13 @@
+name: Test Self Hosted Runner
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: md-gdcc-137
+    steps:
+      - run: echo "Runner is working 🎉"
+      - run: uname -a
